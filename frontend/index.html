@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pokédle — Daily Pokémon Wordle</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="pokedex" id="app">
+  <header class="pokedex-header">
+    <div class="lens-main"><div class="lens-shine"></div></div>
+    <div class="lens-small red"></div>
+    <div class="lens-small yellow"></div>
+    <div class="lens-small green"></div>
+    <h1 class="title">POKÉ<span>DLE</span></h1>
+  </header>
+
+  <div class="stats-bar">
+    <div class="hearts-col">
+      <div class="hearts" id="hearts"></div>
+      <div class="regen-info" id="regenInfo">&nbsp;</div>
+    </div>
+    <div class="day-label" id="dayLabel">—</div>
+    <div class="stars">⭐ <span id="starCount">0</span></div>
+  </div>
+
+  <div class="screen">
+    <div class="screen-bezel" id="screenBezel">
+      <div class="overlay hidden" id="overlay">
+        <h2>OUT OF HEARTS</h2>
+        <p>Your hearts are recovering. Hang tight, trainer.</p>
+        <div class="countdown" id="overlayCountdown">--:--</div>
+      </div>
+      <div class="image-wrap">
+        <div class="pokeball-spin hidden" id="loadingSpinner"></div>
+        <img id="pokeImage" alt="Mystery Pokémon silhouette" />
+      </div>
+      <div class="scanlines"></div>
+      <div class="reveal-name" id="revealName">WHO'S THAT POKÉMON?</div>
+    </div>
+  </div>
+
+  <div class="mask-row" id="maskRow"></div>
+
+  <div class="tiles-grid" id="tilesGrid"></div>
+
+  <form class="guess-form" id="guessForm">
+    <input type="text" id="guessInput" class="guess-input" autocomplete="off" spellcheck="false" placeholder="TYPE NAME" />
+    <button type="submit" class="btn btn-guess" id="guessBtn">GUESS</button>
+  </form>
+
+  <div class="actions">
+    <button type="button" id="hintBtn" class="btn btn-hint">💡 HINT (−½ ♥)</button>
+    <button type="button" id="giveUpBtn" class="btn btn-skip">🏳 GIVE UP</button>
+    <button type="button" id="shareBtn" class="btn btn-share hidden">📋 SHARE</button>
+  </div>
+
+  <div class="message" id="message">Loading today's Pokémon…</div>
+
+  <div class="next-puzzle hidden" id="nextPuzzle">Next Pokémon in <span id="nextPuzzleCountdown">--:--:--</span></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

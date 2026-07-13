@@ -1,0 +1,18 @@
+[
+    {
+        "name": "pikachu",
+        "image": "001-pikachu.png"
+    },
+    {
+        "name": "charizard",
+        "image": "002-charizard.png"
+    },
+    {
+        "name": "gengar",
+        "image": "003-gengar.png"
+    },
+    {
+        "name": "bulbasaur",
+        "image": "004-bulbasaur.png"
+    }
+]
